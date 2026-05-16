@@ -5,7 +5,7 @@ const Dashboard = () => {
     <MainLayout>
 
       <div className="grid grid-cols-4 gap-5">
-        
+
 
         <div className="bg-white p-5 rounded-xl shadow">
           Total Revenue
@@ -20,7 +20,7 @@ const Dashboard = () => {
         </div>
 
         <div className="bg-white p-5 rounded-xl shadow">
-          Expenses
+          Expenses in details
         </div>
 
       </div>
